@@ -28,7 +28,6 @@ public class Point {
 
 
 void main() {
-    Point ORIGIN = new Point(0,0);
     // Create two `Point` objects: one representing the point (2, 5) and stored
     // in the variable `pointOne`, and the other representing the point (3, 0)
     // and stored in the variable `pointTwo`.
@@ -114,7 +113,7 @@ void main() {
     } else {
         System.out.println("p1 does not equal p2");
     }
-    
+
     pointOne = new Point(5, 8);
     pointTwo = new Point(5, 8);
     if (pointOne.getX() == pointTwo.getX() && pointOne.getY() == pointTwo.getY()) {
