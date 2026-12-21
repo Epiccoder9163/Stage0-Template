@@ -24,6 +24,12 @@ void main() {
     // shooter motors. Then print the value of `shooterVelocity`. After running,
     // change `shooterEnabled` to `true` and re-run; the code should now print 1.
     boolean shooterEnabled = false;
+    if (shooterEnabled = true) {
+        int shooterVelocity = 1;
+    } else if (shooterEnabled = false) {
+        int shooterVelocity = 0;
+    }
+    
 
 
     // Print "Success!" if `statusCode` is equal to 0. Otherwise, if `statusCode`
@@ -31,6 +37,14 @@ void main() {
     // After running, change `statusCode` to 0, then 2; the code should print
     // "Success!" and "User exited code." respectively.
     int statusCode = 1;
+    if (statusCode = 0) {
+        System.out.println("Success!");
+    } else if (statusCode != 1) {
+        System.out.println("User exited code.");
+    } else {
+        System.out.println("There was an error.");
+    }
+    statusCode = 0;
 
 
     // If `input` is greater than or equal to 5, print "Controller input detected."
